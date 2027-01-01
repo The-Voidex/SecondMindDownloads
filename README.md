@@ -1,18 +1,26 @@
 # AI 第二大脑 · Android 试用版
 
-**[下载 V0.8.2 试用版 APK](https://github.com/The-Voidex/SecondMindDownloads/releases/download/v0.8.2/SecondMind-v0.8.2-Demo.apk)**　·　Android 8.0 及以上　·　14.4 MiB
+**[下载 V0.8.3 试用版 APK](https://github.com/The-Voidex/SecondMindDownloads/releases/download/v0.8.3/SecondMind-v0.8.3-Demo.apk)**　·　Android 8.0 及以上　·　14.4 MiB
 
-在安卓手机浏览器里打开下载链接，下载完成后点安装。已装本站 V0.8.1 的同学，直接选「更新」，**请勿先卸载**。如果提示签名冲突，请暂停安装，保留原有数据。更新后不支持直接降级。
+用安卓手机浏览器下载，完成后点开 APK 安装。已装本站 V0.8.2 的同学，直接选「更新」，**请勿先卸载**。如果提示签名冲突，请暂停安装，保留原有数据。更新后不支持直接降级。
 
 这是调试签名的试用版。请用虚构内容体验，避免输入密码、学号或私人资料。
 
-[查看 V0.8.2 发布说明](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8.2)
+[查看 V0.8.3 发布说明](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8.3)
+
+### 这次更新了什么
+
+- **常用按键**　按住首页「＋」、搜索或星图工具键时，亮光跟着落指位置出现，松开后回弹。切换视图时，选中项更醒目。
+- **横屏**　首页「更多」在宽度足够的矮屏上分两列。星名会借用星体上方和两侧的空位，给缩放键留出空间。调出键盘时，任务助手会把输入框和常用操作留在可见区域。
+- **兼容性**　修复了 Android 8.0 上一处会导致应用启动崩溃的问题。
+
+部分悬浮按键在 Android 12 上可显示背景模糊，Android 13 及以上还可看到边缘折射。较早系统和低内存设备使用亮边与渐变。
 
 ### 一分钟试试新版
 
-1. **选一颗星。** 在首页点「＋」，分两次记下「图书馆东侧的紫蔷薇开花了」和「机器人底盘调试与转向传感器标定」。打开「记忆 → 星图」，点星体或星名读原文，再返回。只有选中且显示不全的名字会滚动。平移、缩放或回中会保留选择，点空白处取消选择。系统关闭动画时，星名保持静止。
-2. **试一次改期。** 分别发送「明天上午九点练车」和「明天练车改到下午四点」，再问「明天有什么安排？」。核对日程和回答是否显示 16:00。搜「练车」仍可看两条原文，点搜索结果旁的星图按钮能直接定位。
-3. **调一段时间。** 记下「明天下午三点到四点开组会」，打开记录，点时间。改开始时间时可以保持原时长，也可以单独调整结束时间。
+1. **试试按键。** 按住首页「＋」，把手指滑到按钮外再松开，看看操作是否取消。再点一次，写下「明天下午三点去实验室调试机器人」，核对时间后发送。
+2. **把手机横过来。** 回到首页，点「更多 → 体验示例星图」。放大星图，点「社团答辩」的星名读原文，返回后切换深空和晨光，看看星名、缩放键是否都能点到。
+3. **选一颗星。** 在自己的「记忆 → 星图」里点一个长星名，读完再返回。只有选中且显示不全的星名会滚动。平移、缩放或回中会保留选择，点空白处取消。系统关闭动画时，星名保持静止。
 
 **请核对日程和提醒。** 手机按记录当天的日期理解「明天」。识别到的安排可以修改或移出日程，原文会保留。如果两条记录其实是不同场次，可以从旧记录里选「单独安排这条记忆」。遇到跨日或多场安排，请手动确认。
 
@@ -22,20 +30,22 @@
 
 ### 文件校验
 
-- 文件名　`SecondMind-v0.8.2-Demo.apk`
-- 大小　15,126,674 字节
+- 文件名　`SecondMind-v0.8.3-Demo.apk`
+- 大小　15,069,058 字节
 - 应用包名　`com.thevoidex.secondmind.debug`
-- 版本　`0.8.2-demo`（12）
+- 版本　`0.8.3-demo`（13）
 
 SHA-256
 
 ```text
-e8ec4e18a8f57919d9a58e2929fb799cf44ef1368c67f167b669ab55a61d9bc2
+70713e473db4a03b6d3e31548db71f7b22e6c10358dd5339fab84cd3a6305e70
 ```
 
-已在 Android 11 模拟器上用合成数据验证从本站 V0.8.1 覆盖更新，日程和未发送的草稿均保留。真机上的通知时效和语音体验仍待验证。反馈时请注明应用版本、机型、系统版本、字号和复现步骤，截图前请遮住私人内容。
+已在 Android 11 模拟器上用合成数据验证从本站 V0.8.2 覆盖更新，日程、原文和未发送的草稿均保留。真机上的按压手感、流畅度、发热、通知时效和语音体验仍待验证。
 
-**历史版本**　[V0.8.1](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8.1)　·　[V0.8](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8)　·　[V0.7](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.7)　·　[V0.6.2](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.6.2)
+反馈时请注明机型、系统版本、应用版本、横竖屏、字号和复现步骤。截图前请遮住私人内容。
+
+**历史版本**　[V0.8.2](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8.2)　·　[V0.8.1](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8.1)　·　[V0.8](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.8)　·　[V0.7](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.7)　·　[V0.6.2](https://github.com/The-Voidex/SecondMindDownloads/releases/tag/v0.6.2)
 
 ### 第三方组件
 
